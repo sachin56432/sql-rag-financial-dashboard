@@ -1,12 +1,12 @@
-
 streamlit
 pandas
 numpy
-plotly
 mysql-connector-python
+python-dotenv
 langchain
+langchain-core
 langchain-community
-chromadb
+langchain-huggingface
+huggingface-hub
 sentence-transformers
-torch
-transformers
+faiss-cpu
