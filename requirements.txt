@@ -1,12 +1,15 @@
 streamlit
 pandas
 numpy
+plotly
 mysql-connector-python
 python-dotenv
 langchain
 langchain-core
 langchain-community
 langchain-huggingface
+langchain-chroma
+langchain-text-splitters
 huggingface-hub
 sentence-transformers
-faiss-cpu
+chromadb
